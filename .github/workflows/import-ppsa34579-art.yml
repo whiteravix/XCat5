@@ -1,0 +1,34 @@
+name: Import PPSA34579 art
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download art
+        run: |
+          mkdir -p covers heroes logos
+          curl -fsSL -o covers/PPSA34579.jpg "https://i.imgur.com/j7owa69.jpeg"
+          curl -fsSL -o heroes/PPSA34579.jpg "https://i.imgur.com/d2VRn46.jpeg"
+          curl -fsSL -o logos/PPSA34579.png "https://i.imgur.com/Vyj07uK.png"
+          file covers/PPSA34579.jpg heroes/PPSA34579.jpg logos/PPSA34579.png
+          ls -lh covers/PPSA34579.jpg heroes/PPSA34579.jpg logos/PPSA34579.png
+
+      - name: Commit and push
+        run: |
+          git config user.name "xg5-art-bot"
+          git config user.email "88906142+whiteravix@users.noreply.github.com"
+          git add covers/PPSA34579.jpg heroes/PPSA34579.jpg logos/PPSA34579.png
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Add PPSA34579 Phantom Blade 0 art (cover/hero/logo)"
+          git push
