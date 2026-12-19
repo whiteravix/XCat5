@@ -1,0 +1,35 @@
+name: Rewrite art URLs to github.io
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rewrite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rewrite wikigames art host
+        run: |
+          before=$(grep -o 'xcat5.wikigames.ir' games.json | wc -l)
+          echo "wikigames refs before: $before"
+          sed -i 's|https://xcat5.wikigames.ir/|https://whiteravix.github.io/XCat5/|g' games.json
+          sed -i 's|http://xcat5.wikigames.ir/|https://whiteravix.github.io/XCat5/|g' games.json
+          after=$(grep -o 'xcat5.wikigames.ir' games.json | wc -l || true)
+          echo "wikigames refs after: $after"
+          python3 -c "import json; json.load(open('games.json')); print('json ok', len(json.load(open('games.json'))))"
+
+      - name: Commit and push
+        run: |
+          git config user.name "xg5-art-bot"
+          git config user.email "88906142+whiteravix@users.noreply.github.com"
+          git add games.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "fix art URLs: xcat5.wikigames.ir -> whiteravix.github.io/XCat5"
+          git push
