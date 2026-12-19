@@ -1,0 +1,84 @@
+name: Import user catalog patch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download and merge user catalog
+        run: |
+          set -e
+          curl -fsSL -o /tmp/patch.json \
+            "https://tmpfiles.org/dl/1797721303.f25ea9bdf14a7132/wlAcsUbL8qbe/ppsa38500-patch.json"
+          python3 << 'PY'
+          import json, hashlib
+          from pathlib import Path
+
+          def part_of(game_id: str) -> int:
+              h = 2166136261
+              for ch in game_id:
+                  h = (h ^ ord(ch)) * 16777619 & 0xFFFFFFFF
+              return h % 4
+
+          patch = json.loads(Path('/tmp/patch.json').read_text())
+          gid = patch['id']
+          pn = part_of(gid)
+          part_path = Path(f'data/catalog/part-{pn}.json')
+          part = json.loads(part_path.read_text())
+          part[gid] = patch['entry']
+          part_path.write_text(json.dumps(part, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+          print(f'updated {part_path} releases={len(patch["entry"]["releases"])}')
+
+          games = json.loads(Path('games.json').read_text())
+          # art host rewrite (idempotent)
+          text = Path('games.json').read_text()
+          text = text.replace('https://xcat5.wikigames.ir/', 'https://whiteravix.github.io/XCat5/')
+          text = text.replace('http://xcat5.wikigames.ir/', 'https://whiteravix.github.io/XCat5/')
+          games = json.loads(text)
+          for i, g in enumerate(games):
+              if g.get('id') == gid:
+                  # keep merged providers/art from patch game
+                  pg = patch.get('game') or {}
+                  if pg.get('providers'):
+                      g['providers'] = pg['providers']
+                  if pg.get('art'):
+                      art = dict(g.get('art') or {})
+                      art.update(pg['art'])
+                      # force github.io for local paths
+                      for k in ('cover', 'hero', 'logo'):
+                          if isinstance(art.get(k), str):
+                              art[k] = art[k].replace('https://xcat5.wikigames.ir/', 'https://whiteravix.github.io/XCat5/')
+                      g['art'] = art
+                  games[i] = g
+                  print('updated game', gid, 'providers', g.get('providers'))
+                  break
+          Path('games.json').write_text(json.dumps(games, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+          h = hashlib.sha1()
+          h.update(Path('games.json').read_bytes())
+          for n in range(4):
+              h.update(Path(f'data/catalog/part-{n}.json').read_bytes())
+          ver = h.hexdigest()
+          Path('data/catalog-version.json').write_text(json.dumps({'version': ver}), encoding='utf-8')
+          print('catalog-version', ver)
+          print('wikigames left', Path('games.json').read_text().count('xcat5.wikigames.ir'))
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "xg5-art-bot"
+          git config user.email "88906142+whiteravix@users.noreply.github.com"
+          git add games.json data/catalog/part-*.json data/catalog-version.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Import user catalog: GTA6 Pippo 52-part exfat + art URL host fix"
+          git push
