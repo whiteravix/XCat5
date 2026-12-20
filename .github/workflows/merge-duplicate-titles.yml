@@ -1,0 +1,19 @@
+name: Merge duplicate title cards
+on:
+  workflow_dispatch:
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge same-title games
+        run: python3 presence/merge_duplicate_titles.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add games.json data/catalog/part-0.json data/catalog/part-1.json data/catalog/part-2.json data/catalog/part-3.json data/catalog-version.json data/merge-titles-report.json
+          git commit -m "catalog: merge same-title cards into one id (releases combined)" || echo "no change"
+          git push
