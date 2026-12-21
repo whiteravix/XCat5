@@ -8,6 +8,10 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Rebuild data modules from chunks
+        run: |
+          if [ -d presence/_chunks ]; then python3 presence/rebuild_chunks.py; fi
+          test -f presence/mw4_data.py && test -f presence/pragmata_data.py
       - name: Apply edits
         run: python3 presence/apply_mw4_pragmata.py
       - name: Commit
