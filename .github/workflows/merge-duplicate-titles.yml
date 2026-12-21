@@ -10,15 +10,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Restore full pre-merge catalog
+      - name: Restore full pre-merge catalog (separate IDs + releases)
         run: |
           git checkout 276f98f23337420557401fe9c0e80d82efa182c7 -- games.json data/catalog/part-0.json data/catalog/part-1.json data/catalog/part-2.json data/catalog/part-3.json data/catalog-version.json
-      - name: Merge same titles into one card (PS4+PS5)
+      - name: Link same titles via work field (0.6.1 one-card-per-work)
         run: python3 presence/merge_duplicate_titles.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add games.json data/catalog/part-0.json data/catalog/part-1.json data/catalog/part-2.json data/catalog/part-3.json data/catalog-version.json data/merge-titles-report.json
-          git commit -m "catalog: one card per title (merge PS4/PS5 IDs; releases combined)" || echo "no change"
+          git commit -m "catalog: link same-title editions via work for 0.6.1 (keep formats/releases per id)" || echo "no change"
           git push
