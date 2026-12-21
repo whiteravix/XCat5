@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Merge games that share the same normalized title into one card.
+"""Merge games that share the same normalized title AND platform into one card.
 
-Keeps the best primary (prefer PS5, more releases, better art),
-moves all releases onto that id, drops the other games.json rows.
+Cross-platform (PS4 + PS5) titles stay separate so 0.6.1 keeps distinct cards.
+Keeps the best primary (more releases, better art), moves all releases onto that id.
 """
 from __future__ import annotations
 
@@ -31,11 +31,10 @@ def part_of(game_id: str) -> int:
 
 def score_primary(g, details):
     rels = len((details.get(g["id"]) or {}).get("releases") or [])
-    plat = 2 if (g.get("platform") or "").lower() == "ps5" else 1
-    id_bonus = 1 if str(g.get("id", "")).startswith("PPSA") else 0
     art = g.get("art") or {}
     art_score = sum(1 for k in ("cover", "hero", "logo") if art.get(k))
-    return (plat, rels, art_score, id_bonus)
+    id_bonus = 1 if str(g.get("id", "")).startswith("PPSA") else 0
+    return (rels, art_score, id_bonus)
 
 
 def main() -> None:
@@ -47,15 +46,20 @@ def main() -> None:
             details.update(json.loads(p.read_text(encoding="utf-8")))
 
     before = len(games)
+    # SAME TITLE + SAME PLATFORM only (do not merge PS4 into PS5)
     groups = defaultdict(list)
     for g in games:
-        groups[norm_title(g.get("title"))].append(g)
+        plat = (g.get("platform") or "").lower() or (
+            "ps4" if str(g.get("id", "")).startswith("CUSA") else "ps5"
+        )
+        g["platform"] = plat
+        groups[(norm_title(g.get("title")), plat)].append(g)
 
     kept = []
     merged_away = []
     id_map = {}
 
-    for _title, members in groups.items():
+    for (_title, _plat), members in groups.items():
         if len(members) == 1:
             kept.append(members[0])
             continue
@@ -127,9 +131,10 @@ def main() -> None:
         "merged_count": len(merged_away),
         "id_map": id_map,
         "version": ver,
+        "mode": "same-title-same-platform",
     }
     (ROOT / "data" / "merge-titles-report.json").write_text(json.dumps(report, indent=2) + "\n")
-    print(json.dumps({k: report[k] for k in ("before", "after", "merged_count", "version")}, indent=2))
+    print(json.dumps({k: report[k] for k in ("before", "after", "merged_count", "version", "mode")}, indent=2))
 
 
 if __name__ == "__main__":
