@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Apply presence/user-edits-patch.json onto the catalog (upsert games + details)."""
+"""Apply presence/user-edits*.json patches onto the catalog (upsert games + details)."""
 from __future__ import annotations
 import hashlib, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PATCH = ROOT / "presence" / "user-edits-patch.json"
+PRESENCE = ROOT / "presence"
 
 
 def part_of(game_id: str) -> int:
@@ -15,8 +15,24 @@ def part_of(game_id: str) -> int:
     return h % 4
 
 
+def load_patches():
+    files = sorted(PRESENCE.glob("user-edits*.json"))
+    merged = {}
+    for path in files:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(obj, dict):
+            continue
+        for key, entry in obj.items():
+            if key.startswith("_"):
+                continue
+            merged[key] = entry
+    return merged
+
+
 def main() -> None:
-    patch = json.loads(PATCH.read_text(encoding="utf-8"))
+    patch = load_patches()
+    if not patch:
+        raise SystemExit("No presence/user-edits*.json patches found")
     games = json.loads((ROOT / "games.json").read_text(encoding="utf-8"))
     by = {g["id"]: i for i, g in enumerate(games)}
     parts = []
@@ -26,8 +42,6 @@ def main() -> None:
 
     applied = []
     for key, entry in patch.items():
-        if key.startswith("_"):
-            continue
         game = entry.get("game")
         detail = entry.get("detail") or {"releases": [], "page": {"about": [], "shots": [], "summary": ""}}
         if not game or not game.get("id"):
@@ -40,7 +54,6 @@ def main() -> None:
         else:
             by[gid] = len(games)
             games.append(game)
-        # move detail to correct part; remove from others
         for n in range(4):
             parts[n].pop(gid, None)
         parts[part_of(gid)][gid] = detail
