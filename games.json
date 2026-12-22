@@ -5535,10 +5535,7 @@
       "tint": "#322b21",
       "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA01649.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA01649.png"
-    },
-    "metacritic": null,
-    "pinned": false,
-    "warning": ""
+    }
   },
   {
     "id": "PPSA94005",
@@ -5612,7 +5609,7 @@
     "developer": "",
     "publisher": "",
     "releaseDate": "",
-    "year": 0,
+    "year": null,
     "genres": [],
     "features": [],
     "recommendations": 0,
@@ -5620,8 +5617,12 @@
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA05379.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA05379.png",
-      "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA05379.jpg"
-    }
+      "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA05379.jpg",
+      "coverFallbacks": []
+    },
+    "metacritic": null,
+    "pinned": false,
+    "warning": ""
   },
   {
     "id": "CUSA03522",
