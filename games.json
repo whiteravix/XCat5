@@ -5535,7 +5535,10 @@
       "tint": "#322b21",
       "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA01649.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA01649.png"
-    }
+    },
+    "metacritic": null,
+    "pinned": false,
+    "warning": ""
   },
   {
     "id": "PPSA94005",
