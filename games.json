@@ -5556,8 +5556,12 @@
     "recommendations": 0,
     "sizeGb": 66,
     "metacritic": null,
-    "art": {},
-    "pinned": false
+    "art": {
+      "cover": "https://whiteravix.github.io/XCat5/covers/PPSA94005.jpg",
+      "coverFallbacks": []
+    },
+    "pinned": false,
+    "warning": ""
   },
   {
     "id": "PPSA24263",
