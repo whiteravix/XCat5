@@ -1,5 +1,32 @@
 [
   {
+    "id": "PPSA03524",
+    "title": "Grand Theft Auto The Trilogy",
+    "platform": "ps5",
+    "work": null,
+    "providers": [],
+    "direct": true,
+    "developer": "",
+    "publisher": "",
+    "releaseDate": "",
+    "year": null,
+    "genres": [],
+    "features": [],
+    "recommendations": 0,
+    "sizeGb": null,
+    "metacritic": null,
+    "art": {
+      "cover": "https://whiteravix.github.io/XCat5/covers/PPSA03524.jpg",
+      "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA03524.jpg",
+      "coverFallbacks": []
+    },
+    "platforms": [
+      "ps5"
+    ],
+    "pinned": false,
+    "warning": ""
+  },
+  {
     "id": "PPSA11386",
     "title": "007 First Light",
     "platform": "ps5",
@@ -5439,23 +5466,6 @@
     "warning": null
   },
   {
-    "id": "PPSA02050",
-    "title": "Call of Duty Cold War",
-    "platform": "ps5",
-    "work": null,
-    "providers": [
-      "P30Day"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 172,
-    "art": {},
-    "warning": null
-  },
-  {
     "id": "CUSA05369",
     "title": "Call of Duty Infinite Warfare",
     "platform": "ps4",
@@ -5562,40 +5572,6 @@
     },
     "pinned": false,
     "warning": ""
-  },
-  {
-    "id": "PPSA24263",
-    "title": "Call of Duty Modern Warfare III",
-    "platform": "ps5",
-    "work": 1063,
-    "providers": [
-      "P30Day"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 97,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "PPSA24264",
-    "title": "Call of Duty Modern Warfare III",
-    "platform": "ps5",
-    "work": 1063,
-    "providers": [
-      "P30Day"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 101,
-    "art": {},
-    "warning": null
   },
   {
     "id": "CUSA05379",
@@ -5777,7 +5753,13 @@
         "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA23827.png"
       ],
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA23827.png"
-    }
+    },
+    "platforms": [
+      "ps4"
+    ],
+    "metacritic": null,
+    "pinned": false,
+    "warning": ""
   },
   {
     "id": "CUSA00018",
@@ -5841,7 +5823,7 @@
   },
   {
     "id": "PPSA23012",
-    "title": "Call of Duty® Modern Warfare 2",
+    "title": "Call of Duty Modern Warfare 2",
     "platform": "ps5",
     "work": 53,
     "providers": [
@@ -5868,7 +5850,13 @@
       "tint": "#5a5e42",
       "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA23012.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA23012.png"
-    }
+    },
+    "platforms": [
+      "ps4",
+      "ps5"
+    ],
+    "metacritic": null,
+    "pinned": false
   },
   {
     "id": "CUSA00803",
@@ -5991,7 +5979,7 @@
   },
   {
     "id": "CUSA08829",
-    "title": "Call of Duty®: Modern Warfare®",
+    "title": "Call of Duty Modern Warfare",
     "platform": "ps4",
     "work": 52,
     "providers": [
@@ -6018,7 +6006,12 @@
       "tint": "#686361",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA08829.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA08829.png"
-    }
+    },
+    "platforms": [
+      "ps4"
+    ],
+    "metacritic": null,
+    "pinned": false
   },
   {
     "id": "CUSA07904",
@@ -17536,157 +17529,6 @@
     }
   },
   {
-    "id": "CUSA26615",
-    "title": "Grand Theft Auto The Trilogy",
-    "platform": "ps4",
-    "work": 1055,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 10.6,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "CUSA26618",
-    "title": "Grand Theft Auto The Trilogy",
-    "platform": "ps4",
-    "work": 1055,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 22.3,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "PPSA03530",
-    "title": "Grand Theft Auto The Trilogy",
-    "platform": "ps5",
-    "work": 1055,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 11.1,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "PPSA03527",
-    "title": "Grand Theft Auto The Trilogy",
-    "platform": "ps5",
-    "work": 1055,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 5,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "PPSA03524",
-    "title": "Grand Theft Auto The Trilogy",
-    "platform": "ps5",
-    "work": 1055,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "genres": [],
-    "releaseDate": "",
-    "recommendations": 0,
-    "metacritic": null,
-    "sizeGb": 23.3,
-    "art": {},
-    "warning": null
-  },
-  {
-    "id": "CUSA23501",
-    "title": "Grand Theft Auto The Trilogy The Definitive Edition",
-    "platform": "ps4",
-    "work": 140,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "developer": "",
-    "publisher": "Rockstar Games",
-    "releaseDate": "2021-11-11",
-    "year": 2021,
-    "genres": [
-      "Action"
-    ],
-    "features": [],
-    "recommendations": 0,
-    "sizeGb": 22.25,
-    "art": {
-      "cover": "https://whiteravix.github.io/XCat5/covers/CUSA23501.jpg",
-      "coverFallbacks": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2814/4adJ0gjnFRysR59iJSZJFQ1J.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/0106/9EfOgkd9XN01Hzre1v61y27z.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2215/iy50r1frZdOm5qpQyI1pSslj.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2814/rJUoz79dvG3GCWSe9pFewZtz.png?w=384&thumb=false"
-      ],
-      "tint": "#a29d7e",
-      "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA23501.jpg",
-      "logo": "https://whiteravix.github.io/XCat5/logos/CUSA23501.png"
-    },
-    "region": "EUR"
-  },
-  {
-    "id": "PPSA03525",
-    "title": "Grand Theft Auto The Trilogy The Definitive Edition",
-    "platform": "ps5",
-    "work": 140,
-    "providers": [
-      "Top2"
-    ],
-    "direct": true,
-    "developer": "",
-    "publisher": "Rockstar Games",
-    "releaseDate": "2021-11-11",
-    "year": 2021,
-    "genres": [
-      "Action"
-    ],
-    "features": [],
-    "recommendations": 0,
-    "sizeGb": 23.29,
-    "art": {
-      "cover": "https://whiteravix.github.io/XCat5/covers/PPSA03525.jpg",
-      "coverFallbacks": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2814/4adJ0gjnFRysR59iJSZJFQ1J.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/0106/9EfOgkd9XN01Hzre1v61y27z.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2215/iy50r1frZdOm5qpQyI1pSslj.png?w=384&thumb=false",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202110/2814/rJUoz79dvG3GCWSe9pFewZtz.png?w=384&thumb=false"
-      ],
-      "tint": "#a29d7e",
-      "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA03525.jpg",
-      "logo": "https://whiteravix.github.io/XCat5/logos/PPSA03525.png"
-    },
-    "region": "EUR"
-  },
-  {
     "id": "CUSA00411",
     "title": "Grand Theft Auto V",
     "platform": "ps4",
@@ -17797,7 +17639,7 @@
       "DualSense features"
     ],
     "recommendations": 52000,
-    "sizeGb": 205.8,
+    "sizeGb": 207,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA38500.jpg?v=2",
       "coverFallbacks": [
@@ -17821,7 +17663,10 @@
         "لطفا با برنامه های مربوطه از جمله Prospero Manager و غیره که سرعت فن دستگاه قابل تغییر هست، دور فن خنک کننده را بالا ببرید تا دمای دستگاه در زمان بازی بیش از حد مجاز بالاتر نرود."
       ]
     },
-    "pinned": true
+    "pinned": true,
+    "platforms": [
+      "ps5"
+    ]
   },
   {
     "id": "CUSA07863",
@@ -48477,7 +48322,7 @@
   },
   {
     "id": "PPSA94004",
-    "title": "🔥Grand Theft Auto IV🔥",
+    "title": "Grand Theft Auto IV",
     "platform": "ps5",
     "work": null,
     "providers": [
@@ -48490,7 +48335,17 @@
     "recommendations": 0,
     "metacritic": null,
     "sizeGb": 17,
-    "art": {},
-    "warning": null
+    "art": {
+      "coverFallbacks": []
+    },
+    "warning": "",
+    "platforms": [
+      "ps5"
+    ],
+    "year": null,
+    "developer": "",
+    "publisher": "",
+    "features": [],
+    "pinned": false
   }
 ]
