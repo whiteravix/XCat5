@@ -2,8 +2,9 @@
 """Decode presence/user-edits-upload.json (or .gz.b64) and apply to catalog.
 
 Supports:
-  - New format: {"upsert": {id: {game, detail}}, "deleted": [id, ...]}
+  - New format: {"upsert": {id: {game, detail}}, "deleted": [id, ...], "sync": bool}
   - Legacy format: {id: {game, detail}, ...}  (treated as upsert only)
+  - sync=true: after upsert, remove any game id not present in upsert keys
   - Optional gzip+base64 file: presence/user-edits-upload.json.gz.b64
 """
 from __future__ import annotations
@@ -37,11 +38,18 @@ def load_patch() -> dict:
 
 def main() -> None:
     doc = load_patch()
-    if isinstance(doc, dict) and ("upsert" in doc or "deleted" in doc):
+    sync = False
+    if isinstance(doc, dict) and ("upsert" in doc or "deleted" in doc or "sync" in doc):
         upsert = doc.get("upsert") or {}
         deleted = doc.get("deleted") or []
+        sync = bool(doc.get("sync"))
     else:
         upsert = doc if isinstance(doc, dict) else {}
+        deleted = []
+
+    if not isinstance(upsert, dict):
+        upsert = {}
+    if not isinstance(deleted, list):
         deleted = []
 
     games = json.loads((ROOT / "games.json").read_text(encoding="utf-8"))
@@ -52,6 +60,8 @@ def main() -> None:
         parts.append(json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {})
 
     removed = []
+
+    # Explicit deletions
     for gid in deleted:
         gid = str(gid).strip()
         if not gid:
@@ -64,9 +74,11 @@ def main() -> None:
             parts[n].pop(gid, None)
 
     applied = []
-    for key, entry in (upsert or {}).items():
-        game = entry.get("game") if isinstance(entry, dict) else None
-        detail = (entry.get("detail") if isinstance(entry, dict) else None) or {
+    for key, entry in upsert.items():
+        if not isinstance(entry, dict):
+            continue
+        game = entry.get("game")
+        detail = entry.get("detail") or {
             "releases": [],
             "page": {"about": [], "shots": [], "summary": ""},
         }
@@ -84,6 +96,27 @@ def main() -> None:
             parts[n].pop(gid, None)
         parts[part_of(gid)][gid] = detail
         applied.append((gid, len(detail.get("releases") or [])))
+
+    # Full sync: remove anything not in the uploaded upsert set
+    if sync and upsert:
+        keep = set(upsert.keys())
+        # also keep ids from game objects in case keys differ
+        for entry in upsert.values():
+            if isinstance(entry, dict) and isinstance(entry.get("game"), dict):
+                gid = entry["game"].get("id")
+                if gid:
+                    keep.add(gid)
+        new_games = []
+        for g in games:
+            gid = g.get("id")
+            if gid in keep:
+                new_games.append(g)
+            else:
+                removed.append(gid)
+                for n in range(4):
+                    parts[n].pop(gid, None)
+        games = new_games
+        by = {g["id"]: i for i, g in enumerate(games)}
 
     games.sort(key=lambda g: (g.get("title") or "").lower())
     (ROOT / "games.json").write_text(
@@ -104,7 +137,19 @@ def main() -> None:
     (ROOT / "data" / "catalog-version.json").write_text(
         json.dumps({"version": ver}) + "\n"
     )
-    print(json.dumps({"applied": applied, "removed": removed, "games": len(games), "version": ver}, indent=2))
+    print(
+        json.dumps(
+            {
+                "applied": len(applied),
+                "removed": removed,
+                "removedCount": len(removed),
+                "sync": sync,
+                "games": len(games),
+                "version": ver,
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":
