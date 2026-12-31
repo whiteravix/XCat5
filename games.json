@@ -478,7 +478,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA28503.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA28503.png",
@@ -527,7 +527,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1316/8d3bfb88ab72525a9084ed3ce6d4a8e5527b58491a4bd251.png?w=384&thumb=false",
       "tint": "#815866",
@@ -680,7 +680,7 @@
   },
   {
     "id": "CUSA08164",
-    "title": "Aces of the Luftwaffe Squadron را می توان اثری کاملا اکشن دانست که نبردهای آن به صورت بزن-بهادری با زاویه ی دید عمودی انجام می شود. گیم پلی بازی به صورت کامل صداگذاری شده و روایات داستانی در آن صورت می گیرد. شما باید از توانایی های ویژه ی نظامی خود به صورت هوشمندانه استفاده کنید تا بتوانید در برابر موج عظیمی از دشمنان مقاومت نمایید. گلوله های خود را به سمت دشمن سرازیر کرده و آیتم های افزایش قدرت را با دقت جمع آوری کنید. هرکدام از افراد اسکادرون را باتوجه به مهارت های منحصر به فرد خود، آپگرید کنید و درخت مهارت های آن ها را توسعه دهید. امکان اجرای بازی Aces of the Luftwaffe Squadron به صورت لوکال تا حداکثر ۴نفره نیز ممکن است. آیا آماده ی ماموریت هستید؟",
+    "title": "Aces of the Luftwaffe Squadron",
     "platform": "ps4",
     "work": null,
     "providers": [
@@ -695,8 +695,15 @@
     "features": [],
     "recommendations": 0,
     "sizeGb": null,
-    "art": {},
-    "metacritic": null
+    "art": {
+      "coverFallbacks": []
+    },
+    "metacritic": null,
+    "platforms": [
+      "ps4"
+    ],
+    "pinned": false,
+    "warning": ""
   },
   {
     "id": "PPSA16626",
@@ -914,7 +921,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA23753.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA23753.png",
@@ -1207,7 +1214,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {},
     "metacritic": null
   },
@@ -1593,7 +1600,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 25.0,
+    "sizeGb": 25,
     "art": {},
     "metacritic": null
   },
@@ -1684,7 +1691,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA23443.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA23443.png",
@@ -1708,7 +1715,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {},
     "metacritic": null
   },
@@ -1731,7 +1738,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 1.0,
+    "sizeGb": 1,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202408/0912/9ca6ed88169c7e2a27170d1cd923ce77b41fe690429439a8.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -1791,7 +1798,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202211/0810/kSzS6bXcImxYtsKax9w5qW1y.png?w=384&thumb=false",
       "tint": "#5c2f82",
@@ -1843,7 +1850,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 58.0,
+    "sizeGb": 58,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3119/62c379ea2d70eeffdaa610992087f7162ceb5d036a49aa9a.png?w=384&thumb=false",
       "tint": "#6b6f70",
@@ -2619,7 +2626,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 113.0,
+    "sizeGb": 113,
     "art": {},
     "metacritic": null
   },
@@ -3662,7 +3669,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA26222.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA26222.jpg",
@@ -3726,7 +3733,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 46.0,
+    "sizeGb": 46,
     "art": {},
     "metacritic": null
   },
@@ -3827,7 +3834,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {},
     "metacritic": null
   },
@@ -3961,7 +3968,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 53.0,
+    "sizeGb": 53,
     "art": {},
     "metacritic": null
   },
@@ -4331,7 +4338,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28433.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA28433.png",
@@ -4887,7 +4894,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {},
     "metacritic": null
   },
@@ -5032,7 +5039,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11098.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA11098.png",
@@ -5175,7 +5182,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 37.0,
+    "sizeGb": 37,
     "art": {},
     "metacritic": null
   },
@@ -5318,7 +5325,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3013/ecae958537d638f916f6e88dd42ef9b9177a80e12ff16a1d.png?w=384&thumb=false",
       "tint": "#7e5e56",
@@ -5643,7 +5650,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {},
     "metacritic": null
   },
@@ -5695,7 +5702,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {},
     "metacritic": null
   },
@@ -5749,7 +5756,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/ee7d4a20243804f08a3c4a4eb1b4346dbe29dbce0fb59751.png?w=384&thumb=false",
       "tint": "#2b2d29",
@@ -6676,7 +6683,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 16.0,
+    "sizeGb": 16,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA14889.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA14889.jpg",
@@ -6893,7 +6900,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3013/02b1e714b0f267f2ef62fc7f0ef934de009483f4e9335713.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -7098,7 +7105,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 25.0,
+    "sizeGb": 25,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA20221.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA20221.png",
@@ -7123,7 +7130,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15161.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA15161.jpg",
@@ -7147,7 +7154,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17334.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17334.png",
@@ -7301,7 +7308,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0320/edce2d3e20cb874ad82bbf54f00c9e2a3adf7f5bf77665ca.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -7382,7 +7389,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 62.0,
+    "sizeGb": 62,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA23908.jpg?v=20261125",
       "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA23908.jpg?v=20261125",
@@ -7635,7 +7642,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 92.0,
+    "sizeGb": 92,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -7976,7 +7983,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA29843.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA29843.png",
@@ -9007,7 +9014,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA02420.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA02420.png",
@@ -9274,7 +9281,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 43.0,
+    "sizeGb": 43,
     "art": {},
     "metacritic": null
   },
@@ -9375,7 +9382,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA05645.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA05645.png",
@@ -9689,7 +9696,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12153.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA12153.png",
@@ -9713,7 +9720,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 28.0,
+    "sizeGb": 28,
     "art": {},
     "metacritic": null
   },
@@ -9986,7 +9993,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 33.0,
+    "sizeGb": 33,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0511/Mf4pgYWJtQWLwUG66xNIWNJG.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -10157,7 +10164,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA27306.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA27306.png",
@@ -10181,7 +10188,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {},
     "metacritic": null
   },
@@ -10225,7 +10232,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {},
     "metacritic": null
   },
@@ -10653,7 +10660,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 13.0,
+    "sizeGb": 13,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28305.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA28305.png",
@@ -10701,7 +10708,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 38.0,
+    "sizeGb": 38,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA03912.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA03912.png",
@@ -10753,7 +10760,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {},
     "metacritic": null
   },
@@ -10803,7 +10810,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {},
     "metacritic": null
   },
@@ -10904,7 +10911,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 49.0,
+    "sizeGb": 49,
     "art": {},
     "metacritic": null
   },
@@ -10955,7 +10962,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19143.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19143.png",
@@ -11007,7 +11014,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {},
     "metacritic": null
   },
@@ -11058,7 +11065,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {},
     "metacritic": null
   },
@@ -11101,7 +11108,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA02218.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA02218.png",
@@ -11265,7 +11272,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0418/14bb7762f77cb65fb92a4e273732880c3a0c90fa2b3feeeb.png?w=384&thumb=false",
       "tint": "#546084",
@@ -11298,7 +11305,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0621/4fb935ea5e75490740d6726da42d05d953cb50a693188174.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -12067,7 +12074,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -12355,7 +12362,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 30.0,
+    "sizeGb": 30,
     "art": {},
     "metacritic": null
   },
@@ -12456,7 +12463,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 84.0,
+    "sizeGb": 84,
     "art": {},
     "metacritic": null
   },
@@ -12645,7 +12652,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {},
     "metacritic": null
   },
@@ -12694,7 +12701,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25234.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25234.png",
@@ -12940,7 +12947,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -13009,7 +13016,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 41.0,
+    "sizeGb": 41,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA10421.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA10421.jpg",
@@ -13225,7 +13232,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 53.0,
+    "sizeGb": 53,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2520/f3c135f8ebdc50b782c6f5f02b27130b499e22847f05aee6.png?w=384&thumb=false",
       "tint": "#516640",
@@ -13502,7 +13509,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {},
     "metacritic": null
   },
@@ -13555,7 +13562,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 74.0,
+    "sizeGb": 74,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -13701,7 +13708,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 11.0,
+    "sizeGb": 11,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12458.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA12458.jpg",
@@ -13729,7 +13736,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1905/05c35170582c364b8dbde743de84632cf6163880feac01f5.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -13853,7 +13860,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 31.0,
+    "sizeGb": 31,
     "art": {},
     "metacritic": null
   },
@@ -13913,7 +13920,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 123.0,
+    "sizeGb": 123,
     "art": {},
     "metacritic": null
   },
@@ -13997,7 +14004,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 43.0,
+    "sizeGb": 43,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA26996.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA26996.png",
@@ -14083,7 +14090,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {},
     "metacritic": null
   },
@@ -14190,7 +14197,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {},
     "metacritic": null
   },
@@ -14254,7 +14261,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 34.0,
+    "sizeGb": 34,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2414/hvKxJuhFdcpiBIO1wGRDpfpE.png?w=384&thumb=false",
       "tint": "#a5a2aa",
@@ -14330,7 +14337,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 37.0,
+    "sizeGb": 37,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3011/3fa54aeff5be80830260f688d3b58bef16aff72c93dd2cfd.png?w=384&thumb=false",
       "tint": "#9c6532",
@@ -14359,7 +14366,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 56.0,
+    "sizeGb": 56,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17113.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17113.png",
@@ -14468,7 +14475,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11882.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA11882.jpg",
@@ -14705,7 +14712,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {},
     "metacritic": null
   },
@@ -14941,7 +14948,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 13.0,
+    "sizeGb": 13,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28302.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA28302.png",
@@ -15036,7 +15043,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 34.0,
+    "sizeGb": 34,
     "art": {},
     "metacritic": null
   },
@@ -15077,7 +15084,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 45.0,
+    "sizeGb": 45,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA36255.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA36255.jpg",
@@ -15179,7 +15186,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA31704.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA31704.png",
@@ -15658,7 +15665,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11445.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA11445.png",
@@ -15682,7 +15689,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28987.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA28987.jpg",
@@ -15739,7 +15746,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 13.0,
+    "sizeGb": 13,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0909/cy7NDF7RbozcBJQDCe4JeZBW.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -15926,7 +15933,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11608.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA11608.png",
@@ -15950,7 +15957,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 44.0,
+    "sizeGb": 44,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15545.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA15545.jpg",
@@ -15975,7 +15982,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA18987.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA18987.png",
@@ -16000,7 +16007,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA27106.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA27106.png",
@@ -16052,7 +16059,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA31874.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA31874.png",
@@ -16076,7 +16083,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {},
     "metacritic": null
   },
@@ -16097,7 +16104,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {},
     "metacritic": null
   },
@@ -16657,7 +16664,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 21.0,
+    "sizeGb": 21,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1407/a0v5crJH2yW6mjjLVLI5TeHB.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -16737,7 +16744,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/img/rnd/202112/0804/2UTMvRFqn4SdaoxhtQnxchcn.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -17121,7 +17128,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 4.0,
+    "sizeGb": 4,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA10007.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA10007.png",
@@ -17207,7 +17214,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 4.0,
+    "sizeGb": 4,
     "art": {},
     "metacritic": null
   },
@@ -17552,7 +17559,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA30856.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA30856.png",
@@ -17576,7 +17583,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {},
     "metacritic": null
   },
@@ -17636,7 +17643,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13228.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13228.png",
@@ -17706,7 +17713,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202601/0403/ff86b327a95d3cbb6894ec7a84e83e746d0bab6bb3c2f815.png?w=384&thumb=false",
       "tint": "#2d665d",
@@ -17929,7 +17936,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 37.0,
+    "sizeGb": 37,
     "art": {},
     "metacritic": null
   },
@@ -17969,7 +17976,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1023/a96db21b1937e9b8d1db108e8e2aebfcec259db727e75e6d.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -18000,7 +18007,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202008/2818/4xjRkRmOm9wklCdSWXVMaXBi.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -18064,7 +18071,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -18085,7 +18092,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {},
     "metacritic": null
   },
@@ -18319,7 +18326,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13326.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13326.png",
@@ -18776,7 +18783,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 31.0,
+    "sizeGb": 31,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0714/683bb359dcdc3856e433ebadaa56dde7fc04403cea152cf7.png?w=384&thumb=false",
       "tint": "#47271e",
@@ -18834,7 +18841,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 133.0,
+    "sizeGb": 133,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/yZ7dpmjtHr1olhutHT57IFRh.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -18921,7 +18928,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 56.0,
+    "sizeGb": 56,
     "art": {},
     "metacritic": null
   },
@@ -18994,7 +19001,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA34766.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA34766.png",
@@ -19437,7 +19444,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA26546.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA26546.png",
@@ -19807,7 +19814,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -20114,7 +20121,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 70.0,
+    "sizeGb": 70,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA28038.jpg?v=20261125",
       "hero": "https://whiteravix.github.io/XCat5/heroes/PPSA28038.jpg?v=20261125",
@@ -20138,7 +20145,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15460.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA15460.png",
@@ -20208,7 +20215,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202403/2012/55a9a4c60aa14e0e43f073d07b4bb0cdaba82c13f21cfa22.png?w=384&thumb=false",
       "tint": "#876b5f",
@@ -20351,7 +20358,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -20489,7 +20496,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {},
     "metacritic": null
   },
@@ -20585,7 +20592,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 16.0,
+    "sizeGb": 16,
     "art": {},
     "metacritic": null
   },
@@ -21208,7 +21215,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 81.0,
+    "sizeGb": 81,
     "art": {},
     "metacritic": null
   },
@@ -21249,7 +21256,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -21269,7 +21276,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 16.0,
+    "sizeGb": 16,
     "art": {},
     "metacritic": null
   },
@@ -21289,7 +21296,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 45.0,
+    "sizeGb": 45,
     "art": {},
     "metacritic": null
   },
@@ -21457,7 +21464,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 16.0,
+    "sizeGb": 16,
     "art": {},
     "metacritic": null
   },
@@ -21546,7 +21553,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25502.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25502.png",
@@ -21570,7 +21577,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 11.0,
+    "sizeGb": 11,
     "art": {},
     "metacritic": null
   },
@@ -21590,7 +21597,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {},
     "metacritic": null
   },
@@ -21610,7 +21617,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -21895,7 +21902,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA09438.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA09438.png",
@@ -22012,7 +22019,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 21.0,
+    "sizeGb": 21,
     "art": {},
     "metacritic": null
   },
@@ -22568,7 +22575,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202108/2314/Mb0hDTWmMz03k106NQzMjnxn.png?w=384&thumb=false",
       "tint": "#787c92",
@@ -23093,7 +23100,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {},
     "metacritic": null
   },
@@ -23244,7 +23251,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 38.0,
+    "sizeGb": 38,
     "art": {},
     "metacritic": null
   },
@@ -23297,7 +23304,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 28.0,
+    "sizeGb": 28,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1013/d3aafc8e41ade870397342522c1acfc4a8f4bf319052e815.png?w=384&thumb=false",
       "tint": "#625564",
@@ -23363,7 +23370,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA30891.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA30891.png",
@@ -23412,7 +23419,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1916/3f0e5ee57ecfaf0c0dc0ce8f7acd686ef32f454711321f04.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -23504,7 +23511,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {},
     "metacritic": null
   },
@@ -23782,7 +23789,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 30.0,
+    "sizeGb": 30,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17245.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17245.png",
@@ -24551,7 +24558,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -25228,7 +25235,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -25302,7 +25309,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202103/1012/MrFkXNqIim5naTegtJuGDTEb.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -25476,7 +25483,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 44.0,
+    "sizeGb": 44,
     "art": {},
     "metacritic": null
   },
@@ -25497,7 +25504,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 28.0,
+    "sizeGb": 28,
     "art": {},
     "metacritic": null
   },
@@ -25721,7 +25728,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1814/5ee6f5f1f1e3087aa5c969aededa150d716b72e979dd98fc.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -26186,7 +26193,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {},
     "metacritic": null
   },
@@ -26226,7 +26233,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19591.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19591.png",
@@ -26342,7 +26349,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 42.0,
+    "sizeGb": 42,
     "art": {},
     "metacritic": null
   },
@@ -26406,7 +26413,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 51.0,
+    "sizeGb": 51,
     "art": {},
     "metacritic": null
   },
@@ -26596,7 +26603,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 46.0,
+    "sizeGb": 46,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25551.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25551.png",
@@ -26680,7 +26687,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202205/0516/f7oW1UcdrCvZZ3Vfb1DZySY8.png?w=384&thumb=false",
       "tint": "#1d2225",
@@ -26814,7 +26821,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1023/35jaBRLW6kV4wfF3bi0nxRIH.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -26935,7 +26942,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA14538.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA14538.png",
@@ -26960,7 +26967,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -27251,7 +27258,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 59.0,
+    "sizeGb": 59,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA14026.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA14026.png",
@@ -27305,7 +27312,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 75.0,
+    "sizeGb": 75,
     "art": {},
     "metacritic": null
   },
@@ -27325,7 +27332,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA24103.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA24103.png",
@@ -27349,7 +27356,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 30.0,
+    "sizeGb": 30,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA26174.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA26174.png",
@@ -27523,7 +27530,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 51.0,
+    "sizeGb": 51,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA01411.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA01411.png",
@@ -27567,7 +27574,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 107.0,
+    "sizeGb": 107,
     "art": {},
     "metacritic": null
   },
@@ -27699,7 +27706,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28240.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA28240.png",
@@ -27788,7 +27795,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12982.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA12982.png",
@@ -27946,7 +27953,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA05597.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA05597.png",
@@ -27970,7 +27977,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25651.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25651.png",
@@ -28035,7 +28042,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 42.0,
+    "sizeGb": 42,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA47038.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA47038.png",
@@ -28232,7 +28239,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {},
     "metacritic": null
   },
@@ -28566,7 +28573,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA20295.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA20295.png",
@@ -28634,7 +28641,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 43.0,
+    "sizeGb": 43,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17357.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17357.png",
@@ -28658,7 +28665,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25016.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25016.png",
@@ -28706,7 +28713,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28535.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA28535.jpg",
@@ -28751,7 +28758,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 11.0,
+    "sizeGb": 11,
     "art": {},
     "metacritic": null
   },
@@ -28773,7 +28780,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202112/0210/eTx1mKvglIUSFi2DM0gHa8wv.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -28961,7 +28968,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 43.0,
+    "sizeGb": 43,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA07708.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA07708.png",
@@ -29345,7 +29352,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 4.0,
+    "sizeGb": 4,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA20133.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA20133.png",
@@ -29485,7 +29492,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 30.0,
+    "sizeGb": 30,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2311/DsAXfMuKSePSakm5fk4AHE17.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -29559,7 +29566,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {},
     "metacritic": null
   },
@@ -29606,7 +29613,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA37290.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA37290.png",
@@ -29801,7 +29808,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 50.0,
+    "sizeGb": 50,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15467.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA15467.png",
@@ -29904,7 +29911,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA00342.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA00342.jpg",
@@ -29928,7 +29935,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12667.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA12667.png",
@@ -29952,7 +29959,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 21.0,
+    "sizeGb": 21,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA06980.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA06980.jpg",
@@ -29979,7 +29986,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 27.0,
+    "sizeGb": 27,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0213/440802b336fb6400681e66dfefdcf5d9e0270124c970bc93.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -30011,7 +30018,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25622.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25622.png",
@@ -30056,7 +30063,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15295.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA15295.png",
@@ -30081,7 +30088,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 22.0,
+    "sizeGb": 22,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA30839.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA30839.png",
@@ -30136,7 +30143,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA49696.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA49696.png",
@@ -30302,7 +30309,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA27898.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA27898.png",
@@ -30326,7 +30333,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -30346,7 +30353,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 13.0,
+    "sizeGb": 13,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA18441.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA18441.png",
@@ -30394,7 +30401,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 44.0,
+    "sizeGb": 44,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19447.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19447.png",
@@ -30418,7 +30425,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 37.0,
+    "sizeGb": 37,
     "art": {},
     "metacritic": null
   },
@@ -30438,7 +30445,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 54.0,
+    "sizeGb": 54,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA28234.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA28234.png",
@@ -30532,7 +30539,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 137.0,
+    "sizeGb": 137,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2609/278035a1f94e3a07d4d0f74cd61b987af14a833b65a56cd2.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -30579,7 +30586,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 84.0,
+    "sizeGb": 84,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA48139.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA48139.png",
@@ -30690,7 +30697,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 122.0,
+    "sizeGb": 122,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA35889.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA35889.png",
@@ -30796,7 +30803,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {},
     "metacritic": null
   },
@@ -30861,7 +30868,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -31283,7 +31290,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 33.0,
+    "sizeGb": 33,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA26280.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA26280.png",
@@ -31459,7 +31466,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25399.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25399.png",
@@ -31820,7 +31827,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 89.0,
+    "sizeGb": 89,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1202/5b7b5dbfb349815652339c30b2f35cb565934be85ecdc188.png?w=384&thumb=false",
       "tint": "#4d535b",
@@ -32109,7 +32116,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 57.0,
+    "sizeGb": 57,
     "art": {},
     "metacritic": null
   },
@@ -32655,7 +32662,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {},
     "metacritic": null
   },
@@ -32733,7 +32740,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 21.0,
+    "sizeGb": 21,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA38272.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA38272.png",
@@ -33034,7 +33041,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA15489.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA15489.png",
@@ -33229,7 +33236,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1002/585fa2ede4c88fa20a773ec44b110e0c84c4a5baeb51ed5b.png?w=384&thumb=false",
       "tint": "#7c8d88",
@@ -33334,7 +33341,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2712/64ae6c8627b6300b4c5bdb5f7137f250e560fb4f70af0c8a.png?w=384&thumb=false",
       "tint": "#371513",
@@ -33365,7 +33372,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 9.0,
+    "sizeGb": 9,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1909/93dd02b6676b8f34738166f248d60790c790df5fd993950f.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -33393,7 +33400,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA01761.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA01761.png",
@@ -33499,7 +33506,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {},
     "metacritic": null
   },
@@ -33568,7 +33575,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -33589,7 +33596,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA05110.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA05110.png",
@@ -33726,7 +33733,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 37.0,
+    "sizeGb": 37,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17416.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17416.png",
@@ -33910,7 +33917,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1214/9ec3be8acd540e2f84e7362cb492e8d53b93e8a7bea4cd5f.png?w=384&thumb=false",
       "tint": "#171615",
@@ -33938,7 +33945,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA20526.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA20526.png",
@@ -33962,7 +33969,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13480.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13480.png",
@@ -34054,7 +34061,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {},
     "metacritic": null
   },
@@ -34304,7 +34311,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA47693.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA47693.png",
@@ -34732,7 +34739,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA04957.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA04957.png",
@@ -34776,7 +34783,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 34.0,
+    "sizeGb": 34,
     "art": {},
     "metacritic": null
   },
@@ -34816,7 +34823,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 38.0,
+    "sizeGb": 38,
     "art": {},
     "metacritic": null
   },
@@ -34837,7 +34844,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA20100.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA20100.png",
@@ -35074,7 +35081,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 45.0,
+    "sizeGb": 45,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202303/2118/d3d2c90964dff8791d7d2f6be2a0e3ad3bc731e9dda39b96.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -35580,7 +35587,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {},
     "metacritic": null
   },
@@ -35715,7 +35722,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA03214.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA03214.png",
@@ -35764,7 +35771,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA02421.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA02421.png",
@@ -35854,7 +35861,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA18360.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA18360.png",
@@ -36583,7 +36590,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA10100.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA10100.png",
@@ -36665,7 +36672,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 41.0,
+    "sizeGb": 41,
     "art": {
       "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA18194_00/3/i_57907aa710fd87de64898fb84e2fa96477f3fe0dc708ee87b25e3e20be3ee7a8/i/icon0.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -36925,7 +36932,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA23641.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA23641.png",
@@ -37045,7 +37052,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13020.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13020.png",
@@ -37143,7 +37150,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 42.0,
+    "sizeGb": 42,
     "art": {},
     "metacritic": null
   },
@@ -37199,7 +37206,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 25.0,
+    "sizeGb": 25,
     "art": {},
     "metacritic": null
   },
@@ -37528,7 +37535,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 68.0,
+    "sizeGb": 68,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0608/PQLu1uL387j8p4FZjpuFconi.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -37580,7 +37587,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 51.0,
+    "sizeGb": 51,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA02873.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA02873.png",
@@ -37773,7 +37780,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA34698.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA34698.png",
@@ -37922,7 +37929,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA25132.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA25132.png",
@@ -38002,7 +38009,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2612/c0678b7593a66fda882dddfe590e609c96072dc1887082e3.png?w=384&thumb=false",
       "tint": "#624025",
@@ -38208,7 +38215,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {},
     "metacritic": null
   },
@@ -38232,7 +38239,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1616/5aaf09c67ac30ee60c8d9a85d52906b81eda86c43465ca01.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -38281,7 +38288,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA08218.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA08218.png",
@@ -38563,7 +38570,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -38727,7 +38734,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12289.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA12289.png",
@@ -38979,7 +38986,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {},
     "metacritic": null
   },
@@ -39207,7 +39214,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 58.0,
+    "sizeGb": 58,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1407/420dcf45979ace1b7c97122a2dc0eb479428590ecab89c2b.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -39287,7 +39294,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11217.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA11217.png",
@@ -39705,7 +39712,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {},
     "metacritic": null
   },
@@ -39853,7 +39860,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {},
     "metacritic": null
   },
@@ -39980,7 +39987,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA04868.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA04868.png",
@@ -40034,7 +40041,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -40087,7 +40094,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -40184,7 +40191,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {},
     "metacritic": null
   },
@@ -40286,7 +40293,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 1.0,
+    "sizeGb": 1,
     "art": {},
     "metacritic": null
   },
@@ -40307,7 +40314,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 6.0,
+    "sizeGb": 6,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19345.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19345.png",
@@ -40656,7 +40663,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://pub-ce6b40c14d144a128552570bcf6bb628.r2.dev/exFAT/Sonic_Unleashed_Recompiled.jpg",
       "tint": "#636e7e",
@@ -40875,7 +40882,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA24277.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA24277.png",
@@ -41133,7 +41140,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {},
     "metacritic": null
   },
@@ -41287,7 +41294,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {},
     "metacritic": null
   },
@@ -41444,7 +41451,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 36.0,
+    "sizeGb": 36,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/58ef6a7a23ea91e8b89e02f00792bde4c839daa63b90da0e.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -41704,7 +41711,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -41728,7 +41735,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 41.0,
+    "sizeGb": 41,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2110/422562f57b88bf0efe97eb9dde23aef5ac80fc4a82d4398d.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -41947,7 +41954,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 26.0,
+    "sizeGb": 26,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA05526.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA05526.png",
@@ -41971,7 +41978,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 15.0,
+    "sizeGb": 15,
     "art": {},
     "metacritic": null
   },
@@ -42156,7 +42163,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 31.0,
+    "sizeGb": 31,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA29578.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA29578.png",
@@ -42447,7 +42454,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {},
     "metacritic": null
   },
@@ -42511,7 +42518,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0808/a9bccabff2827e97d5797a2760b5f8a9013ffd62ed4eaf84.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -42847,7 +42854,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA16741.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA16741.jpg",
@@ -42944,7 +42951,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 4.0,
+    "sizeGb": 4,
     "art": {},
     "metacritic": null
   },
@@ -43039,7 +43046,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA18374.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA18374.png",
@@ -43259,7 +43266,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202212/1517/sPQQKdgWYe0hIQDWU9kpQf97.png?w=384&thumb=false",
       "tint": "#ddc70c",
@@ -43423,7 +43430,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 41.0,
+    "sizeGb": 41,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202309/2809/3fa4e48846311a603ec988d1a47f3b4411e035bd8e536346.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -43452,7 +43459,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 39.0,
+    "sizeGb": 39,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17195.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17195.png",
@@ -43576,7 +43583,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 1.0,
+    "sizeGb": 1,
     "art": {},
     "metacritic": null
   },
@@ -43621,7 +43628,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA11115.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA11115.png",
@@ -43756,7 +43763,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA29248.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA29248.png",
@@ -43780,7 +43787,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {},
     "metacritic": null
   },
@@ -44043,7 +44050,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17812.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17812.png",
@@ -44153,7 +44160,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 73.0,
+    "sizeGb": 73,
     "art": {},
     "metacritic": null
   },
@@ -44525,7 +44532,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 51.0,
+    "sizeGb": 51,
     "art": {},
     "metacritic": null
   },
@@ -44579,7 +44586,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202405/0320/6410b2c91023e9bdc53bc408a308b27d03751c1a70aa35f2.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -44786,7 +44793,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 27.0,
+    "sizeGb": 27,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2609/0X1osDfPlYkZagD3oN31Nd6w.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -44815,7 +44822,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 34.0,
+    "sizeGb": 34,
     "art": {},
     "metacritic": null
   },
@@ -45043,7 +45050,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 125.0,
+    "sizeGb": 125,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0320/dda6507cae2232eed3e7ab82a5a3acddd7dcf182458658d7.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -45133,7 +45140,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {},
     "metacritic": null
   },
@@ -45379,7 +45386,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 46.0,
+    "sizeGb": 46,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13903.jpg?v=20261125",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13903.png",
@@ -45403,7 +45410,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12943.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA12943.jpg",
@@ -45496,7 +45503,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 2.0,
+    "sizeGb": 2,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA29479.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA29479.png",
@@ -45665,7 +45672,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA03627.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA03627.png",
@@ -45975,7 +45982,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13509.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13509.png",
@@ -46077,7 +46084,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {},
     "metacritic": null
   },
@@ -46276,7 +46283,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 25.0,
+    "sizeGb": 25,
     "art": {},
     "metacritic": null
   },
@@ -46468,7 +46475,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 31.0,
+    "sizeGb": 31,
     "art": {},
     "metacritic": null
   },
@@ -46523,7 +46530,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 78.0,
+    "sizeGb": 78,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2016/379d164fd28434b14dfbcfa635a75e116082523d91fab225.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -46575,7 +46582,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 57.0,
+    "sizeGb": 57,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3117/T8S5mhuuJH8h4tcQj8herpUO.png?w=384&thumb=false",
       "tint": "#836f52",
@@ -46722,7 +46729,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 32.0,
+    "sizeGb": 32,
     "art": {},
     "metacritic": null
   },
@@ -46765,7 +46772,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/PPSA20946.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/PPSA20946.png",
@@ -46859,7 +46866,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 52.0,
+    "sizeGb": 52,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0514/ce9a6b7632e0f12a14a33b2b08fb43da30f15b5378cedaed.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -46922,7 +46929,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 7.0,
+    "sizeGb": 7,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA43622.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA43622.png",
@@ -47130,7 +47137,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 38.0,
+    "sizeGb": 38,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202309/1513/13cc5d766f0304251af228fb311c71a8fdd537dcc53a4e58.png?w=384&thumb=false",
       "tint": "#595d46",
@@ -47178,7 +47185,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 45.0,
+    "sizeGb": 45,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA16506.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA16506.png",
@@ -47341,7 +47348,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 44.0,
+    "sizeGb": 44,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA08661.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA08661.png",
@@ -47652,7 +47659,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 24.0,
+    "sizeGb": 24,
     "art": {},
     "metacritic": null
   },
@@ -48148,7 +48155,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 5.0,
+    "sizeGb": 5,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA29199.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA29199.png",
@@ -48391,7 +48398,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19355.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19355.png",
@@ -48446,7 +48453,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 33.0,
+    "sizeGb": 33,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA33668.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA33668.png",
@@ -48470,7 +48477,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {},
     "metacritic": null
   },
@@ -49047,7 +49054,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA17001.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA17001.png",
@@ -49071,7 +49078,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -49091,7 +49098,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -49113,7 +49120,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 3.0,
+    "sizeGb": 3,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202203/3011/GT1ZAtZiXW05nON8ZB6TdNA2.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -49405,7 +49412,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -49816,7 +49823,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -49888,7 +49895,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 22.0,
+    "sizeGb": 22,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0217/71QYUM7oGW12BWjFE75v7Rly.png?w=384&thumb=false",
       "tint": "#213027",
@@ -50128,7 +50135,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 11.0,
+    "sizeGb": 11,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA27065.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA27065.png",
@@ -50265,7 +50272,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 62.0,
+    "sizeGb": 62,
     "art": {},
     "metacritic": null
   },
@@ -50286,7 +50293,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA32701.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA32701.png",
@@ -50539,7 +50546,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 77.0,
+    "sizeGb": 77,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13595.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13595.png",
@@ -50611,7 +50618,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA12641.jpg",
       "hero": "https://whiteravix.github.io/XCat5/heroes/CUSA12641.jpg",
@@ -50635,7 +50642,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 8.0,
+    "sizeGb": 8,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA13339.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA13339.png",
@@ -50904,7 +50911,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA16782.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA16782.png",
@@ -51032,7 +51039,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 23.0,
+    "sizeGb": 23,
     "art": {},
     "metacritic": null
   },
@@ -51159,7 +51166,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {},
     "metacritic": null
   },
@@ -51247,7 +51254,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 47.0,
+    "sizeGb": 47,
     "art": {},
     "metacritic": null
   },
@@ -51462,7 +51469,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 25.0,
+    "sizeGb": 25,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA27790.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA27790.png",
@@ -51486,7 +51493,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 20.0,
+    "sizeGb": 20,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19439.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19439.png",
@@ -51571,7 +51578,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 29.0,
+    "sizeGb": 29,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA33609.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA33609.png",
@@ -51661,7 +51668,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 11.0,
+    "sizeGb": 11,
     "art": {},
     "metacritic": null
   },
@@ -51741,7 +51748,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {},
     "metacritic": null
   },
@@ -51990,7 +51997,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 50.0,
+    "sizeGb": 50,
     "art": {},
     "metacritic": null
   },
@@ -52011,7 +52018,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 114.0,
+    "sizeGb": 114,
     "art": {},
     "metacritic": null
   },
@@ -52155,7 +52162,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 21.0,
+    "sizeGb": 21,
     "art": {
       "cover": "https://whiteravix.github.io/XCat5/covers/CUSA19096.jpg",
       "logo": "https://whiteravix.github.io/XCat5/logos/CUSA19096.png",
@@ -52478,7 +52485,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 19.0,
+    "sizeGb": 19,
     "art": {},
     "metacritic": null
   },
@@ -53344,7 +53351,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 4.0,
+    "sizeGb": 4,
     "art": {},
     "metacritic": null
   },
@@ -53364,7 +53371,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 43.0,
+    "sizeGb": 43,
     "art": {},
     "metacritic": null
   },
@@ -53384,7 +53391,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 16.0,
+    "sizeGb": 16,
     "art": {},
     "metacritic": null
   },
@@ -53455,7 +53462,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 42.0,
+    "sizeGb": 42,
     "art": {},
     "metacritic": null
   },
@@ -53475,7 +53482,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 40.0,
+    "sizeGb": 40,
     "art": {},
     "metacritic": null
   },
@@ -53515,7 +53522,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 70.0,
+    "sizeGb": 70,
     "art": {},
     "metacritic": null
   },
@@ -53630,7 +53637,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 38.0,
+    "sizeGb": 38,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/img/rnd/202105/1416/S6JkHc7R2AZWAuXor9VNlkCK.png?w=384&thumb=false",
       "tint": "#426699"
@@ -53693,7 +53700,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {},
     "metacritic": null
   },
@@ -53813,7 +53820,7 @@
     ],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 12.0,
+    "sizeGb": 12,
     "art": {
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0722/KF4GiVmKeA75MZpzEn32ev3g.png?w=384&thumb=false",
       "coverFallbacks": [
@@ -53913,7 +53920,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 18.0,
+    "sizeGb": 18,
     "art": {},
     "metacritic": null
   },
@@ -53933,7 +53940,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 10.0,
+    "sizeGb": 10,
     "art": {},
     "metacritic": null
   },
@@ -53953,7 +53960,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 14.0,
+    "sizeGb": 14,
     "art": {},
     "metacritic": null
   },
@@ -53993,7 +54000,7 @@
     "genres": [],
     "features": [],
     "recommendations": 0,
-    "sizeGb": 17.0,
+    "sizeGb": 17,
     "art": {},
     "metacritic": null
   },
